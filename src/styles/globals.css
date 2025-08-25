@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* your global resets/tokens can follow */
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+body {
+  @apply bg-white text-gray-900 antialiased;
+}
